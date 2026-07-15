@@ -21,3 +21,7 @@ env/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Local data store (this tool appends to data-persistence's real store,
+# never a repo-local one; ignore any that appears from ad-hoc local runs)
+/data/
